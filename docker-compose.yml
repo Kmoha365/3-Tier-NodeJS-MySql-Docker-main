@@ -24,7 +24,7 @@ services:
     environment:
       DB_HOST: mysql                 # Hostname within Docker network (the MySQL service name)
       DB_USER: root                  # MySQL root user
-      DB_PASSWORD: password          # MySQL root user password
+      DB_PASSWORD: password        # MySQL root user password
       DB_NAME: test_db               # Database to connect to
       PORT: 5000                     # Port the app will listen on
     ports:
@@ -41,4 +41,3 @@ networks:
 
 volumes:
   mysql_data:
-
